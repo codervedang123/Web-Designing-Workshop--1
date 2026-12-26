@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 10 Extended - Hamburger Navbar</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: "Times New Roman", serif; }
+
+        /* Mobile first */
+        .navbar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #222;
+            color: #fff;
+        }
+
+        .logo, .actions, .hamburger { padding: 0.8rem 1rem; }
+        .logo { font-size: 1.4rem; font-weight: bold; }
+        .actions { display: flex; gap: 1.2rem; }
+
+        .navbar a { color: #fff; text-decoration: none; }
+        .actions a { font-weight: bold; }
+
+        /* Hidden checkbox (checkbox hack) */
+        .toggle { position: absolute; opacity: 0; }
+        .hamburger { font-size: 1.8rem; cursor: pointer; }
+        .toggle:focus-visible ~ .hamburger { outline: 2px solid #fff; }
+
+        /* Menu is hidden until the checkbox is checked */
+        .menu {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            order: 1;
+            width: 100%;
+            list-style: none;
+            background-color: #333;
+            padding: 0.5rem 0;
+        }
+
+        .menu a { display: block; padding: 0.6rem 1rem; }
+        .toggle:checked ~ .menu { display: flex; }
+
+        /* Tablet and desktop: full menu */
+        @media (min-width: 769px) {
+            .toggle, .hamburger { display: none; }
+
+            .menu {
+                display: flex;
+                flex-direction: row;
+                order: 0;
+                width: auto;
+                background-color: transparent;
+                padding: 0;
+            }
+
+            .actions { order: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <input type="checkbox" id="menu-toggle" class="toggle">
+        <div class="logo">ShopEase</div>
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+        <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Deals</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="actions">
+            <a href="#">Cart &#128722;</a>
+            <a href="#">Login</a>
+        </div>
+    </nav>
+
+    <main>
+        <h2>Welcome to ShopEase!</h2>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </main>
+
+</body>
+</html>
