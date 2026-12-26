@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 7 - Navigation Menu</title>
+    <style>
+        body { margin: 8px; font-family: "Times New Roman", serif; }
+
+        /* block: takes the full width */
+        header {
+            display: block;
+            background-color: lightgray;
+            text-align: center;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        /* inline: stays within the line of text */
+        header span { display: inline; color: red; }
+
+        nav a {
+            text-decoration: none;
+            color: #551a8b;
+            padding: 8px 5px;
+            margin-right: 10px;
+        }
+
+        /* inline-block menu */
+        .menu1 a {
+            display: inline-block;
+            background-color: lightblue;
+        }
+
+        /* floated menu */
+        .menu2 { margin-top: 10px; }
+        .menu2 a {
+            float: left;
+            background-color: lightgreen;
+        }
+
+        /* clear: stops later content from wrapping around the floats */
+        .clear { clear: both; }
+    </style>
+</head>
+<body>
+
+    <header>My <span>Website</span> Navigation</header>
+
+    <nav class="menu1">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <nav class="menu2">
+        <a href="#">Dashboard</a>
+        <a href="#">Profile</a>
+        <a href="#">Messages</a>
+        <a href="#">Logout</a>
+    </nav>
+
+    <div class="clear"></div>
+
+</body>
+</html>
