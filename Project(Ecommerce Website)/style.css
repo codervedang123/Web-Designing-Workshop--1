@@ -1027,3 +1027,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100% }
     .product { break-inside: avoid; box-shadow: none }
 }
 
+
+/* Dark form color scheme */
+body.dark input, body.dark select { color-scheme: dark }
+
