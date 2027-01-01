@@ -1142,3 +1142,6 @@ body.dark .product-media { background: linear-gradient(145deg, #29263e, #211e33)
 
 /* Close button radius */
 .close { border-radius: 10px }
+
+/* Category icon size */
+.category .emoji { font-size: 32px }
