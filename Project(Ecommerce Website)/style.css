@@ -1031,3 +1031,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100% }
 /* Dark form color scheme */
 body.dark input, body.dark select { color-scheme: dark }
 
+
+/* Clean FAQ disclosure marker */
+.faq summary::-webkit-details-marker { display: none }
+
