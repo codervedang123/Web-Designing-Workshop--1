@@ -1018,3 +1018,12 @@ button:disabled, input:disabled, select:disabled { cursor: not-allowed }
 /* Mobile text sizing */
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100% }
 
+
+/* Print-friendly website */
+@media print {
+    header, .topline, .drawer, .drawer-backdrop, .modal, .toast, footer { display: none !important }
+    body { background: #fff; color: #000 }
+    .wrap { width: 100% }
+    .product { break-inside: avoid; box-shadow: none }
+}
+
