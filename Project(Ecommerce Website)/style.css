@@ -1005,3 +1005,8 @@
 /* Keyboard focus visibility */
 :focus-visible { outline: 3px solid #ffd447; outline-offset: 3px }
 
+
+/* Text selection styling */
+::selection { background: #28176d; color: #fff }
+body.dark ::selection { background: #ffd447; color: #19152c }
+
