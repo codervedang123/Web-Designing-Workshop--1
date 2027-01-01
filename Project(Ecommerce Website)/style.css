@@ -1109,3 +1109,6 @@ body.dark .product-media { background: linear-gradient(145deg, #29263e, #211e33)
 /* Product image transition */
 .product-media>img { transition: transform .25s ease }
 .product-media:hover>img { transform: scale(1.03) }
+
+/* Logo letter spacing */
+.logo { letter-spacing: -.5px }
