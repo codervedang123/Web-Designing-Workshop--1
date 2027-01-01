@@ -1090,3 +1090,6 @@ body.dark .product-media { background: linear-gradient(145deg, #29263e, #211e33)
 
 /* Wishlist hover scale */
 .heart:hover { transform: scale(1.08) }
+
+/* Add cart press feedback */
+.add:active { transform: scale(.98) }
