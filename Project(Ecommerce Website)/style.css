@@ -1065,3 +1065,6 @@ body.dark .product-media { background: linear-gradient(145deg, #29263e, #211e33)
 
 /* Add cart transition */
 .add { transition: background .2s ease, color .2s ease, transform .2s ease }
+
+/* Primary button transition */
+.primary { transition: background .2s ease, color .2s ease, transform .2s ease }
