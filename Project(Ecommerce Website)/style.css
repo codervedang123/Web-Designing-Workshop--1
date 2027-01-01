@@ -1157,3 +1157,6 @@ body.dark .product-media { background: linear-gradient(145deg, #29263e, #211e33)
 
 /* Primary font weight */
 .primary { font-weight: 800 }
+
+/* Secondary font weight */
+.secondary { font-weight: 800 }
