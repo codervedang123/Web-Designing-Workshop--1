@@ -1001,3 +1001,7 @@
                 transition: none !important
             }
         }
+
+/* Keyboard focus visibility */
+:focus-visible { outline: 3px solid #ffd447; outline-offset: 3px }
+
