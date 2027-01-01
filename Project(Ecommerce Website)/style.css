@@ -1010,3 +1010,7 @@
 ::selection { background: #28176d; color: #fff }
 body.dark ::selection { background: #ffd447; color: #19152c }
 
+
+/* Disabled control feedback */
+button:disabled, input:disabled, select:disabled { cursor: not-allowed }
+
