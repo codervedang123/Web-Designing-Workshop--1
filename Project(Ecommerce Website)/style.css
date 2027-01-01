@@ -1163,3 +1163,6 @@ body.dark .product-media { background: linear-gradient(145deg, #29263e, #211e33)
 
 /* Icon button font size */
 .iconbtn { font-size: 18px }
+
+/* Cart button font size */
+.cartbtn { font-size: 14px }
