@@ -1053,3 +1053,6 @@ body.dark .product-media { background: linear-gradient(145deg, #29263e, #211e33)
 
 /* Navigation link transition */
 .navlinks a { transition: color .2s ease }
+
+/* Category card transition */
+.category { transition: transform .2s ease, box-shadow .2s ease }
