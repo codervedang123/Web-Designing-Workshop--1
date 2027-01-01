@@ -1096,3 +1096,6 @@ body.dark .product-media { background: linear-gradient(145deg, #29263e, #211e33)
 
 /* Primary press feedback */
 .primary:active { transform: scale(.98) }
+
+/* Icon press feedback */
+.iconbtn:active { transform: scale(.94) }
