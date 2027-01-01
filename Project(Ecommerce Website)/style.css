@@ -1014,3 +1014,7 @@ body.dark ::selection { background: #ffd447; color: #19152c }
 /* Disabled control feedback */
 button:disabled, input:disabled, select:disabled { cursor: not-allowed }
 
+
+/* Mobile text sizing */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100% }
+
