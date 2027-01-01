@@ -1118,3 +1118,6 @@ body.dark .product-media { background: linear-gradient(145deg, #29263e, #211e33)
 
 /* Category card radius */
 .category { border-radius: 18px }
+
+/* Filter button radius */
+.filter { border-radius: 999px }
