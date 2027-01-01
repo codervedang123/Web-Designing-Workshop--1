@@ -1043,3 +1043,7 @@ a, button, input, select { -webkit-tap-highlight-color: transparent }
 /* Touch control behavior */
 button, input, select { touch-action: manipulation }
 
+
+/* Dark product media contrast */
+body.dark .product-media { background: linear-gradient(145deg, #29263e, #211e33) }
+
