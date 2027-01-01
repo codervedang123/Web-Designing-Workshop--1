@@ -1099,3 +1099,6 @@ body.dark .product-media { background: linear-gradient(145deg, #29263e, #211e33)
 
 /* Icon press feedback */
 .iconbtn:active { transform: scale(.94) }
+
+/* Cart press feedback */
+.cartbtn:active { transform: scale(.97) }
