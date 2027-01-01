@@ -1166,3 +1166,6 @@ body.dark .product-media { background: linear-gradient(145deg, #29263e, #211e33)
 
 /* Cart button font size */
 .cartbtn { font-size: 14px }
+
+/* Close button font size */
+.close { font-size: 16px }
