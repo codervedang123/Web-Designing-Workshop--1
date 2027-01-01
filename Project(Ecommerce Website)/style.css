@@ -1039,3 +1039,7 @@ body.dark input, body.dark select { color-scheme: dark }
 /* Mobile tap highlight */
 a, button, input, select { -webkit-tap-highlight-color: transparent }
 
+
+/* Touch control behavior */
+button, input, select { touch-action: manipulation }
+
